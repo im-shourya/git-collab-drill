@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Event Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Campus Event Hub</h1>
+    <p>See what is happening on campus, or add your own event.</p>
+
+    <h2>Events</h2>
+    <p id="status" role="status">Loading events...</p>
+    <ul id="events"></ul>
+
+    <h2>Add an event</h2>
+    <form id="add">
+      <label>Title <input name="title" required></label>
+      <label>Date <input name="date" type="date" required></label>
+      <label>Venue <input name="venue" required></label>
+      <button>Add event</button>
+    </form>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

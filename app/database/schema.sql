@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS events (
+  id    INTEGER PRIMARY KEY,
+  title TEXT NOT NULL,
+  date  TEXT NOT NULL,  -- YYYY-MM-DD
+  venue TEXT NOT NULL
+);

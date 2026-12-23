@@ -132,6 +132,8 @@ git push origin main
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) first.
 
+**After the drills:** work on the real project in [app/](app/README.md) by picking an open issue.
+
 ## 4. Command cheat sheet
 
 | Command | What it does |
