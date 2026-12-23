@@ -2,6 +2,10 @@
 
 A practice repository for learning to work as a team with Git and GitHub. You cannot break anything here: you work on your own copy (a **fork**) and send changes back with a **pull request** (PR).
 
+**For the whole club: tech, creative and corporate.** No coding is needed: every drill is editing a line or two of text.
+
+Git not installing? Do drill 1 in the browser: fork, open `members/_template.md` and copy its text, go to `members/`, **Add file → Create new file**, name it `<you>.md`, paste and fill in, **Commit changes → Create a new branch** `add/<you>`, then open the PR.
+
 In every command below, replace `<you>` with your GitHub username (drop the `<` `>`).
 
 ## 1. Setup (do this before the session)
