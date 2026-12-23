@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Our Team</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Team Name Goes Here</h1>
+  </header>
+
+  <main>
+    <section>
+      <h2>About us</h2>
+      <p>Write one or two sentences about your team.</p>
+    </section>
+
+    <section>
+      <h2>Members</h2>
+      <ul id="members"></ul>
+    </section>
+  </main>
+
+  <script>
+    fetch("members.json")
+      .then((response) => response.json())
+      .then((members) => {
+        for (const { name, role } of members) {
+          const item = document.createElement("li");
+          item.className = "member";
+          item.textContent = `${name} (${role})`;
+          document.getElementById("members").append(item);
+        }
+      })
+      .catch(() => {
+        document.getElementById("members").textContent =
+          "Could not load members.json. Run a local server and check the JSON for mistakes.";
+      });
+  </script>
+</body>
+</html>

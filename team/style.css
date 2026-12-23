@@ -1,0 +1,25 @@
+:root {
+  --accent: #555555;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 40rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+h1, h2 {
+  color: var(--accent);
+}
+
+#members {
+  padding: 0;
+  list-style: none;
+}
+
+.member {
+  border: 1px solid #cccccc;
+  padding: 0.5rem;
+  margin-bottom: 0.5rem;
+}
