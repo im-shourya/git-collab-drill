@@ -1,7 +1,9 @@
 # Your Name
 
-- **GitHub:** @your-username
-- **Domain:** tech / creative / corporate
-- **Role:** (for example: backend, design, sponsorship)
+Shourya Parashar
+
+- **GitHub:** @im-shourya
+- **Domain:** tech
+- **Role:** frontend
 - **One thing I want to learn:**
 - **Fun fact:**
